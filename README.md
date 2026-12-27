@@ -38,7 +38,6 @@ telco_aiops_simulation_platform/
 │  ├─ processed/
 │  ├─ sample/
 │  └─ exports/
-├─ docs/
 ├─ src/
 │  ├─ aiops/
 │  ├─ api/

@@ -7,3 +7,6 @@ __pycache__/
 data/processed/*.db
 data/exports/*
 !data/exports/.gitkeep
+_records/
+STATE.md
+journal*
